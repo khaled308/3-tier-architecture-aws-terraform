@@ -41,3 +41,8 @@ variable "alb_listener_protocol" {
 variable "alb_listener_action_type" {
   type = string
 }
+variable "alb_health_check_path" {
+  description = "Path the target group health-checks on"
+  type        = string
+  default     = "/"
+}
